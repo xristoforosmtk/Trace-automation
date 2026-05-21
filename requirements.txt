@@ -1,0 +1,6 @@
+ezdxf[draw]>=1.1.0
+python-docx>=1.1.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+# pywin32 only needed on production machine with AutoCAD
+# pip install pywin32
